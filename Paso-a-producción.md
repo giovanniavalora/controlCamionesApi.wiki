@@ -4,3 +4,6 @@ Recuerde respaldar la base de datos antes de cualquier acción con:
 
 para reducir el tamaño del sql se puede generar un comprimido:
 * `docker exec -t docker_db_1 pg_dumpall -c -U ohl | gzip > ./dump_$(date +"%Y-%m-%d_%H_%M_%S").gz`
+
+## Restaurar Base de Datos
+* `cat your_dump.sql | docker exec -i your-db-container psql -U postgres`
