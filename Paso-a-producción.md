@@ -1,2 +1,4 @@
 Recuerde respaldar la base de datos antes de cualquier acción con:
+***
+
 `docker exec -t **docker_db_1** pg_dumpall -c -U **ohl** | gzip > ./dump_$(date +"%Y-%m-%d_%H_%M_%S").gz`
